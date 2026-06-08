@@ -1,0 +1,430 @@
+Microsoft Windows [Version 10.0.26200.8457]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Lenovo> cd ^E
+The filename, directory name, or volume label syntax is incorrect.
+
+C:\Users\Lenovo>cd /
+
+C:\>e:
+
+E:\>mkdir practice
+
+E:\>
+E:\>cd practice
+
+E:\practice>mkdir html css java script
+
+E:\practice>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice
+
+06-06-2026  09:47    <DIR>          .
+06-06-2026  09:47    <DIR>          css
+06-06-2026  09:47    <DIR>          html
+06-06-2026  09:47    <DIR>          java
+06-06-2026  09:47    <DIR>          script
+               0 File(s)              0 bytes
+               5 Dir(s)  157,182,922,752 bytes free
+
+E:\practice> cd html
+
+E:\practice\html>cd..
+
+E:\practice>cd css
+
+E:\practice\css>cd..
+
+E:\practice>cd java
+
+E:\practice\java>cd..
+
+E:\practice>mkdir student
+
+E:\practice>cd student
+
+E:\practice\student>mkdir unit1 unit2 unit3
+
+E:\practice\student>
+E:\practice\student>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\student
+
+06-06-2026  09:50    <DIR>          .
+06-06-2026  09:49    <DIR>          ..
+06-06-2026  09:50    <DIR>          unit1
+06-06-2026  09:50    <DIR>          unit2
+06-06-2026  09:50    <DIR>          unit3
+               0 File(s)              0 bytes
+               5 Dir(s)  157,182,922,752 bytes free
+
+E:\practice\student>cd unit1
+
+E:\practice\student\unit1>echo welcome to menstack
+welcome to menstack
+
+E:\practice\student\unit1>cd..
+
+E:\practice\student>cd unit1
+
+E:\practice\student\unit1>echo welcome to MERNstack .>>notes.txt
+
+E:\practice\student\unit1>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\student\unit1
+
+06-06-2026  09:51    <DIR>          .
+06-06-2026  09:50    <DIR>          ..
+06-06-2026  09:51                24 notes.txt
+               1 File(s)             24 bytes
+               2 Dir(s)  157,182,922,752 bytes free
+
+E:\practice\student\unit1>cd..
+
+E:\practice\student>cd..
+
+E:\practice>mkdir training
+
+E:\practice>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice
+
+06-06-2026  09:52    <DIR>          .
+06-06-2026  09:47    <DIR>          css
+06-06-2026  09:47    <DIR>          html
+06-06-2026  09:47    <DIR>          java
+06-06-2026  09:47    <DIR>          script
+06-06-2026  09:50    <DIR>          student
+06-06-2026  09:52    <DIR>          training
+               0 File(s)              0 bytes
+               7 Dir(s)  157,182,922,752 bytes free
+
+E:\practice>cd..
+
+E:\>cd practice\training
+
+E:\practice\training>mkdir backup source
+
+E:\practice\training>cd source
+
+E:\practice\training\source>echo this is source data >>data.txt
+
+E:\practice\training\source>copy data.txt ../backup
+        1 file(s) copied.
+
+E:\practice\training\source>
+E:\practice\training\source>cd..
+
+E:\practice\training>cd backup
+
+E:\practice\training\backup>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\training\backup
+
+06-06-2026  09:53    <DIR>          .
+06-06-2026  09:54    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  157,182,922,752 bytes free
+
+E:\practice\training\backup>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\training\backup
+
+06-06-2026  09:55    <DIR>          .
+06-06-2026  09:56    <DIR>          ..
+06-06-2026  09:53                22 data.txt
+               1 File(s)             22 bytes
+               2 Dir(s)  157,182,914,560 bytes free
+
+E:\practice\training\backup>cd ../..
+
+E:\practice>mkdir company
+
+E:\practice>cd company
+
+E:\practice\company>mkdir hr employ
+
+E:\practice\company>cd hr
+
+E:\practice\company\hr>echo>>employ.txt
+
+E:\practice\company\hr>move employ.txt ../employ
+        1 file(s) moved.
+
+E:\practice\company\hr>cd..
+
+E:\practice\company>cd employ
+
+E:\practice\company\employ>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\company\employ
+
+06-06-2026  09:58    <DIR>          .
+06-06-2026  09:57    <DIR>          ..
+06-06-2026  09:58                13 employ.txt
+               1 File(s)             13 bytes
+               2 Dir(s)  157,182,914,560 bytes free
+
+E:\practice\company\employ>cd../..
+
+E:\practice>echo annual performance report>>report.txt
+
+E:\practice>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice
+
+06-06-2026  09:59    <DIR>          .
+06-06-2026  09:57    <DIR>          company
+06-06-2026  09:47    <DIR>          css
+06-06-2026  09:47    <DIR>          html
+06-06-2026  09:47    <DIR>          java
+06-06-2026  09:59                27 report.txt
+06-06-2026  09:47    <DIR>          script
+06-06-2026  09:50    <DIR>          student
+06-06-2026  09:56    <DIR>          training
+               1 File(s)             27 bytes
+               8 Dir(s)  157,182,910,464 bytes free
+
+E:\practice>ren report.txt final_report.txt
+
+E:\practice>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice
+
+06-06-2026  10:00    <DIR>          .
+06-06-2026  09:57    <DIR>          company
+06-06-2026  09:47    <DIR>          css
+06-06-2026  09:59                27 final_report.txt
+06-06-2026  09:47    <DIR>          html
+06-06-2026  09:47    <DIR>          java
+06-06-2026  09:47    <DIR>          script
+06-06-2026  09:50    <DIR>          student
+06-06-2026  09:56    <DIR>          training
+               1 File(s)             27 bytes
+               8 Dir(s)  157,182,910,464 bytes free
+
+E:\practice>mkdir college
+
+E:\practice>cd collage
+The system cannot find the path specified.
+
+E:\practice>cd college
+
+E:\practice\college>mkdir sem1 sem2 sem3
+
+E:\practice\college>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\college
+
+06-06-2026  10:01    <DIR>          .
+06-06-2026  10:00    <DIR>          ..
+06-06-2026  10:01    <DIR>          sem1
+06-06-2026  10:01    <DIR>          sem2
+06-06-2026  10:01    <DIR>          sem3
+               0 File(s)              0 bytes
+               5 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\college>cd sem1
+
+E:\practice\college\sem1>echo mern stack notes>>mern.txt
+
+E:\practice\college\sem1>copy mern.txt ..\sem2
+        1 file(s) copied.
+
+E:\practice\college\sem1>copy mern.txt ..\sem3
+        1 file(s) copied.
+
+E:\practice\college\sem1>cd..
+
+E:\practice\college>cd sem3
+
+E:\practice\college\sem3>ren mern.txt mern_notes.txt
+
+E:\practice\college\sem3>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\college\sem3
+
+06-06-2026  10:04    <DIR>          .
+06-06-2026  10:01    <DIR>          ..
+06-06-2026  10:02                18 mern_notes.txt
+               1 File(s)             18 bytes
+               2 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\college\sem3>cd../..
+
+E:\practice>mkdir demo
+
+E:\practice>cd demo
+
+E:\practice\demo> mkdir fol1 fol2 fol3
+
+E:\practice\demo>cd fol1
+
+E:\practice\demo\fol1>echo temparory data>>temp.txt
+
+E:\practice\demo\fol1>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\demo\fol1
+
+06-06-2026  10:05    <DIR>          .
+06-06-2026  10:05    <DIR>          ..
+06-06-2026  10:05                16 temp.txt
+               1 File(s)             16 bytes
+               2 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\demo\fol1>del temp.txt
+
+E:\practice\demo\fol1>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\demo\fol1
+
+06-06-2026  10:05    <DIR>          .
+06-06-2026  10:05    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\demo\fol1>cd..
+
+E:\practice\demo>rmdir /s fol1
+fol1, Are you sure (Y/N)? y
+
+E:\practice\demo>rmdir /s /q fol2
+
+E:\practice\demo>rmdir /s /q fol3
+
+E:\practice\demo>cd..
+
+E:\practice>rmdir /s /q demo
+
+E:\practice>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice
+
+06-06-2026  10:07    <DIR>          .
+06-06-2026  10:01    <DIR>          college
+06-06-2026  09:57    <DIR>          company
+06-06-2026  09:47    <DIR>          css
+06-06-2026  09:59                27 final_report.txt
+06-06-2026  09:47    <DIR>          html
+06-06-2026  09:47    <DIR>          java
+06-06-2026  09:47    <DIR>          script
+06-06-2026  09:50    <DIR>          student
+06-06-2026  09:56    <DIR>          training
+               1 File(s)             27 bytes
+               9 Dir(s)  157,182,910,464 bytes free
+
+E:\practice>mkdir "sharda university agra"
+
+E:\practice>cd sharda university agra
+
+E:\practice\sharda university agra>mkdir unit1
+
+E:\practice\sharda university agra>cd unit1
+
+E:\practice\sharda university agra\unit1>mkdir sprint1
+
+E:\practice\sharda university agra\unit1>cd sprint1
+
+E:\practice\sharda university agra\unit1\sprint1>mkdir day1 day2 day3
+
+E:\practice\sharda university agra\unit1\sprint1>cd day1
+
+E:\practice\sharda university agra\unit1\sprint1\day1>echo mern stack day1 notes>>notes.txt
+
+E:\practice\sharda university agra\unit1\sprint1\day1>copy notes.txt ../day2
+        1 file(s) copied.
+
+E:\practice\sharda university agra\unit1\sprint1\day1>move notes.txt ../day3
+        1 file(s) moved.
+
+E:\practice\sharda university agra\unit1\sprint1\day1>cd ..
+
+E:\practice\sharda university agra\unit1\sprint1>cd day3
+
+E:\practice\sharda university agra\unit1\sprint1\day3>ren notes.txt final_notes.txt
+
+E:\practice\sharda university agra\unit1\sprint1\day3>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\sharda university agra\unit1\sprint1\day3
+
+06-06-2026  10:11    <DIR>          .
+06-06-2026  10:10    <DIR>          ..
+06-06-2026  10:09                23 final_notes.txt
+               1 File(s)             23 bytes
+               2 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\sharda university agra\unit1\sprint1\day3>cd../../../..
+
+E:\practice>mkdir mern_stack
+
+E:\practice>cd mern_stack
+
+E:\practice\mern_stack>mkdir frontant backand
+
+E:\practice\mern_stack>mkdir database
+
+E:\practice\mern_stack>cd frontant
+
+E:\practice\mern_stack\frontant>
+E:\practice\mern_stack\frontant>echo HTML CSS AND REACT >>syllabus.txt
+
+E:\practice\mern_stack\frontant>copy syllabus.txt..\backand\
+syllabus.txt..\backand\*
+The system cannot find the path specified.
+        0 file(s) copied.
+
+E:\practice\mern_stack\frontant>move syllabus.txt ..\database\\
+        1 file(s) moved.
+
+E:\practice\mern_stack\frontant>cd..
+
+E:\practice\mern_stack>cd database
+
+E:\practice\mern_stack\database>ren syllabus.txt db_topics.txt
+
+E:\practice\mern_stack\database>echo temporary fi;e for cleanup >>delete.txt
+
+E:\practice\mern_stack\database>dir
+ Volume in drive E is New Volume
+ Volume Serial Number is A00E-E860
+
+ Directory of E:\practice\mern_stack\database
+
+06-06-2026  10:17    <DIR>          .
+06-06-2026  10:13    <DIR>          ..
+06-06-2026  10:14                21 db_topics.txt
+06-06-2026  10:17                29 delete.txt
+               2 File(s)             50 bytes
+               2 Dir(s)  157,182,910,464 bytes free
+
+E:\practice\mern_stack\database>
